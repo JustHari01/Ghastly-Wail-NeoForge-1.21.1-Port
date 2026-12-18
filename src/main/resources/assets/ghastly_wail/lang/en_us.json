@@ -1,0 +1,8 @@
+{
+  "gamerule.ghastly_wail:obsidianConversionChance": "Portal obsidian conversion chance",
+  "gamerule.ghastly_wail:obsidianConversionChance.description": "Percent chance per plain obsidian block. Zero disables conversion.",
+  "gamerule.ghastly_wail:convertedObsidianBreakChance": "Converted obsidian shatter chance",
+  "gamerule.ghastly_wail:convertedObsidianBreakChance.description": "Percent chance to drop the converted block. Zero leaves crying obsidian standing.",
+  "advancements.ghastly_wail.make_obsidian_cry.title": "A Portal in Tears",
+  "advancements.ghastly_wail.make_obsidian_cry.description": "Witness a ghast turn portal obsidian into crying obsidian."
+}

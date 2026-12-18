@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.hariporter.ghastlywail.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "GhastPortalRecordMixin",
+    "PortalContactMixin",
+    "LivingDeathCommitMixin",
+    "IntegerGameRuleFactory"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

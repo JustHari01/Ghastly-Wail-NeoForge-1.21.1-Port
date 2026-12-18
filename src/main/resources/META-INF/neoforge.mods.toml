@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="ghastly_wail"
+version="1.2.1-alpha.1"
+displayName="Ghastly Wail (Unofficial NeoForge Port)"
+authors="Will (supersaiyansubtlety), Hari_Porter (unofficial NeoForge adaptation)"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/ghastly-wail"
+description="Unofficial, AI-assisted NeoForge adaptation. By default a Ghast death inside a complete portal destroys the plain obsidian frame and drops it as crying obsidian. Modify the built-in game rule to disable conversion."
+[[mixins]]
+config="ghastly-wail-neoforge.mixins.json"
+[[dependencies.ghastly_wail]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.ghastly_wail]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"

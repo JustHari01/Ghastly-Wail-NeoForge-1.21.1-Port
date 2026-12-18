@@ -1,0 +1,10 @@
+Ghastly Wail 1.2.1, Copyright (c) 2024 Will (supersaiyansubtlety).
+Upstream: https://modrinth.com/mod/ghastly-wail
+Exact source: https://gitlab.com/supersaiyansubtlety/ghastly_wail/-/tree/d22c07571523fc7963cbb000084c1fe9f8ad6cf4
+Full upstream MIT terms appear in LICENSE.
+
+Unofficial, AI-assisted NeoForge 1.21.1 adaptation by Hari_Porter; not affiliated with or endorsed by the original author.
+This mod intentionally destroys plain obsidian frames by default when a Ghast dies inside a lit complete Nether portal. Drops are Crying Obsidian; vanilla doTileDrops controls item spawning.
+Set /gamerule ghastly_wail:obsidianConversionChance 0 (or mobGriefing false) to prevent conversion; set ghastly_wail:convertedObsidianBreakChance 0 to leave converted Crying Obsidian in place instead of spawning items.
+The two original rule names/defaults remain. Loaded rectangular bounds, per-block de-duplication and literal percentage rolls keep each eligible block to one independent decision. Near players receive a separate namespaced advancement; vanilla's pickup advancement and piglin bartering are unchanged.
+No upstream art, translated lang files, optional Fabric barter datapack, or bundled dependencies. The optional pack was disabled by default in the original and its legacy loot table path is not installed.

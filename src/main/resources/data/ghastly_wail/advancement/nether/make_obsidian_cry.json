@@ -1,0 +1,30 @@
+{
+  "parent": "minecraft:nether/root",
+  "criteria": {
+    "convert": {
+      "conditions": {},
+      "trigger": "ghastly_wail:made_obsidian_cry"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.ghastly_wail.make_obsidian_cry.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "minecraft:crying_obsidian"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.ghastly_wail.make_obsidian_cry.title"
+    }
+  },
+  "requirements": [
+    [
+      "convert"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
